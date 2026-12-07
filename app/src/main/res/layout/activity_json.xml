@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8FF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rezervări evenimente"
+            android:textColor="#1D4ED8"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etJsonEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Numele evenimentului"
+            android:inputType="text"
+            android:backgroundTint="#2563EB"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <EditText
+            android:id="@+id/etJsonName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Numele tău"
+            android:inputType="text"
+            android:backgroundTint="#2563EB"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <EditText
+            android:id="@+id/etJsonSeats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Număr de locuri"
+            android:inputType="number"
+            android:backgroundTint="#2563EB"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <EditText
+            android:id="@+id/etJsonIndoor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Indoor? (da/nu)"
+            android:inputType="text"
+            android:backgroundTint="#2563EB"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <Button
+            android:id="@+id/btnJsonAdd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#2563EB"
+            android:text="Adaugă"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnJsonRead"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#059669"
+            android:text="Citește"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnJsonDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#DC2626"
+            android:text="Șterge tot"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Conținut:"
+            android:textColor="#374151"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvJsonContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="#E0F2FE"
+            android:padding="10dp"
+            android:text="(gol)"
+            android:textColor="#374151"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#6B7280"
+            android:text="Înapoi"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

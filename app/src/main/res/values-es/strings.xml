@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Campus Events</string>
+    <string name="title_main">Campus Events</string>
+    <string name="subtitle_main">Próximos eventos en el campus universitario</string>
+    <string name="label_all_events">Eventos disponibles</string>
+    <string name="label_max_price">Precio máximo</string>
+    <string name="hint_max_price">Ejemplo: 20 o 20.5</string>
+    <string name="label_min_price">Precio mínimo</string>
+    <string name="hint_min_price">Ejemplo: 5 o 5.5</string>
+    <string name="condition_indoor_only">Solo eventos en interior</string>
+    <string name="button_filter">Filtrar</string>
+    <string name="label_filtered_events">Resultados filtrados</string>
+    <string name="no_results">No se encontraron resultados.</string>
+    <string name="label_language">Idioma:</string>
+    <string name="flag_description">Bandera</string>
+    <string name="error_min_price">Precio mínimo inválido</string>
+    <string name="error_max_price">Precio máximo inválido</string>
+    <string name="error_price_range">El precio mínimo no puede superar el máximo</string>
+    <string name="label_seats">Plazas disponibles</string>
+    <string name="label_price">Precio</string>
+    <string name="label_type">Tipo</string>
+    <string name="label_date">Fecha</string>
+    <string name="price_free">gratis</string>
+    <string name="price_lei">lei</string>
+    <string name="type_indoor">interior</string>
+    <string name="type_outdoor">exterior</string>
+    <string name="event_workshop">Taller de Android</string>
+    <string name="event_party">Fiesta de Bienvenida</string>
+    <string name="event_hackathon">Hackathon</string>
+    <string name="event_basketball">Partido de baloncesto</string>
+    <string name="event_cv">Presentación de CV</string>
+    <string name="event_ngo">Feria de ONG</string>
+    <string name="filter_title">Filtrar eventos</string>
+    <string name="button_map">Mapa de eventos</string>
+</resources>

@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8FF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bază de date"
+            android:textColor="#1D4ED8"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Secțiunea Evenimente -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Adaugă eveniment"
+            android:textColor="#1F2937"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etDbEventName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Numele evenimentului"
+            android:inputType="text"
+            android:backgroundTint="#2563EB"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <EditText
+            android:id="@+id/etDbEventPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Preț (ex: 25.5)"
+            android:inputType="numberDecimal"
+            android:backgroundTint="#2563EB"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <EditText
+            android:id="@+id/etDbEventIndoor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Indoor? (da/nu)"
+            android:inputType="text"
+            android:backgroundTint="#2563EB"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <Button
+            android:id="@+id/btnDbAddEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#2563EB"
+            android:text="Adaugă eveniment"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+
+        <EditText
+            android:id="@+id/etDbUpdateEventId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID eveniment de actualizat"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etDbUpdateEventPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Preț nou"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/btnDbUpdateEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Actualizează eveniment" />
+
+        <!-- Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="#E2E8F0" />
+
+        <!-- Secțiunea Participanți -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Adaugă participant"
+            android:textColor="#1F2937"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etDbPartEventId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID eveniment"
+            android:inputType="number"
+            android:backgroundTint="#059669"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <EditText
+            android:id="@+id/etDbPartName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Numele participantului"
+            android:inputType="text"
+            android:backgroundTint="#059669"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <EditText
+            android:id="@+id/etDbPartSeats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Număr locuri"
+            android:inputType="number"
+            android:backgroundTint="#059669"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <EditText
+            android:id="@+id/etDbPartDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Data (ex: 10.04.2026)"
+            android:inputType="text"
+            android:backgroundTint="#059669"
+            android:padding="10dp"
+            android:minHeight="52dp"
+            android:autofillHints="no" />
+
+        <Button
+            android:id="@+id/btnDbAddParticipant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#059669"
+            android:text="Adaugă participant"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etDbUpdatePartId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID participant de actualizat"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etDbUpdatePartSeats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Locuri noi"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnDbUpdateParticipant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Actualizează participant" />
+
+        <!-- Separator -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="#E2E8F0" />
+
+        <Button
+            android:id="@+id/btnDbRead"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#7C3AED"
+            android:text="Citește tot"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnDbDeleteAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#DC2626"
+            android:text="Șterge tot"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Conținut bază de date:"
+            android:textColor="#374151"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvDbContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="#E0F2FE"
+            android:padding="10dp"
+            android:text="(gol)"
+            android:textColor="#374151"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnDbBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#6B7280"
+            android:text="Înapoi"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,3 @@
+# Copy this file to local.properties and fill in your own key.
+# local.properties is ignored by Git, so the key is never published.
+MAPS_API_KEY=

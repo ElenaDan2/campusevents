@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Campus Events</string>
+    <string name="title_main">Campus Events</string>
+    <string name="subtitle_main">Evenimentele viitoare din campusul studențesc</string>
+    <string name="label_all_events">Evenimente disponibile</string>
+    <string name="label_max_price">Preț maxim</string>
+    <string name="hint_max_price">Exemplu: 20 sau 20.5</string>
+    <string name="label_min_price">Preț minim</string>
+    <string name="hint_min_price">Exemplu: 5 sau 5.5</string>
+    <string name="condition_indoor_only">Doar evenimente indoor</string>
+    <string name="button_filter">Filtrează</string>
+    <string name="label_filtered_events">Rezultate filtrate</string>
+    <string name="no_results">Nu există rezultate.</string>
+    <string name="label_language">Limba:</string>
+    <string name="flag_description">Steag</string>
+    <string name="error_min_price">Preț minim invalid</string>
+    <string name="error_max_price">Preț maxim invalid</string>
+    <string name="error_price_range">Prețul minim nu poate depăși maximul</string>
+    <string name="label_seats">Locuri disponibile</string>
+    <string name="label_price">Preț</string>
+    <string name="label_type">Tip</string>
+    <string name="label_date">Data</string>
+    <string name="price_free">gratuit</string>
+    <string name="price_lei">lei</string>
+    <string name="type_indoor">indoor</string>
+    <string name="type_outdoor">outdoor</string>
+    <string name="event_workshop">Workshop Android</string>
+    <string name="event_party">Party Boboci</string>
+    <string name="event_hackathon">Hackathon</string>
+    <string name="event_basketball">Meci de baschet</string>
+    <string name="event_cv">Prezentare CV</string>
+    <string name="event_ngo">Târg ONG</string>
+    <string name="filter_title">Filtrează evenimentele</string>
+    <string name="button_map">Harta evenimentelor</string>
+</resources>

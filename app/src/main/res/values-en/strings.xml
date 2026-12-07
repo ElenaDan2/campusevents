@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Campus Events</string>
+    <string name="title_main">Campus Events</string>
+    <string name="subtitle_main">Upcoming events in the student campus</string>
+    <string name="label_all_events">Available events</string>
+    <string name="label_max_price">Maximum price</string>
+    <string name="hint_max_price">Example: 20 or 20.5</string>
+    <string name="label_min_price">Minimum price</string>
+    <string name="hint_min_price">Example: 5 or 5.5</string>
+    <string name="condition_indoor_only">Indoor events only</string>
+    <string name="button_filter">Filter</string>
+    <string name="label_filtered_events">Filtered results</string>
+    <string name="no_results">No results found.</string>
+    <string name="label_language">Language:</string>
+    <string name="flag_description">Flag</string>
+    <string name="error_min_price">Invalid minimum price</string>
+    <string name="error_max_price">Invalid maximum price</string>
+    <string name="error_price_range">Minimum price cannot exceed maximum</string>
+    <string name="label_seats">Available seats</string>
+    <string name="label_price">Price</string>
+    <string name="label_type">Type</string>
+    <string name="label_date">Date</string>
+    <string name="price_free">free</string>
+    <string name="price_lei">lei</string>
+    <string name="type_indoor">indoor</string>
+    <string name="type_outdoor">outdoor</string>
+    <string name="event_workshop">Android Workshop</string>
+    <string name="event_party">Freshmen Party</string>
+    <string name="event_hackathon">Hackathon</string>
+    <string name="event_basketball">Basketball Match</string>
+    <string name="event_cv">CV Presentation</string>
+    <string name="event_ngo">NGO Fair</string>
+    <string name="filter_title">Filter events</string>
+    <string name="button_map">Events map</string>
+</resources>
